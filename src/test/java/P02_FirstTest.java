@@ -16,7 +16,19 @@ public class P02_FirstTest {
         page.navigate("https://www.babayigit.net/test");
         page.setViewportSize(widht,height);
         Thread.sleep(5000);
-    System.out.println(page.title());
+        System.out.println(page.title());
+        page.navigate("https://www.testotomasyonu.com");
+
+        page.goBack();
+        Thread.sleep(5000);
+        System.out.println(page.title());
+
+        page.reload();
+        Thread.sleep(5000);
+        System.out.println(page.title());
+        page.goForward();
+        System.out.println(page.title());
+
         page.close();
         browser.close();
         playwright.close();
